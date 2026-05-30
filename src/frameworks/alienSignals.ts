@@ -1,7 +1,5 @@
-import { getDefaultSystem } from "alien-signals/esm";
 import { ReactiveFramework } from "../util/reactiveFramework";
-
-const { signal, computed, effect, startBatch, endBatch } = getDefaultSystem();
+import { signal, computed, effect, startBatch, endBatch } from "alien-signals";
 
 export const alienFramework: ReactiveFramework = {
   name: "alien-signals",
